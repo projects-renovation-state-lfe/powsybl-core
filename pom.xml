@@ -136,7 +136,7 @@
         <poi.version>6.0.0</poi.version>
         <!-- rdf4j can be updated to v6 once powsybl uses Java 25 -->
         <rdf4j.version>5.3.2</rdf4j.version>
-        <re2j.version>1.8</re2j.version>
+        <re2j.version>1.9</re2j.version>
         <!-- is sirocco really that useful or could we manage without it? -->
         <sirocco.version>1.0</sirocco.version>
         <slf4j.version>2.0.20</slf4j.version>
