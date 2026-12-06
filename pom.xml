@@ -101,7 +101,7 @@
 
         <assertj.version>3.27.7</assertj.version>
         <autoservice.version>1.1.1</autoservice.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
         <commonscli.version>1.11.0</commonscli.version>
         <commonscodec.version>1.23.0</commonscodec.version>
         <commonscompress.version>1.28.0</commonscompress.version>
